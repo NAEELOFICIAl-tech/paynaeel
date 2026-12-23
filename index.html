@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>paynaeel</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:#f5f5f5;padding:16px;text-align:center}
+.box{background:white;padding:22px;border-radius:20px;max-width:400px;margin:auto;box-shadow:0 0 12px #ccc}
+h2{font-size:26px;letter-spacing:1px}
+h2 span{color:#a855f7}
+.sub{font-size:12px;color:#888;margin:4px 0 14px}
+img{width:100%;border-radius:15px;border:2px solid #eee;background:#fff}
+.perhatian{background:#fff3cd;padding:14px;border-radius:12px;font-weight:bold;font-size:13px;line-height:1.5;margin:15px 0;border:1px solid #ffe08a;text-align:left}
+.dana{background:#f0f8ff;padding:15px;border-radius:12px;text-align:left;font-size:14px;line-height:1.6}
+.dana b{font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.btn-copy{background:#a855f7;color:#fff;border:none;padding:8px 14px;border-radius:10px;font-weight:800;cursor:pointer}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>pay<span>naeel</span></h2>
+<div class="sub">paynael.vercel.app</div>
+
+<img src="https://files.catbox.moe/6mhcj0.jpg" alt="qris paynaeel" onerror="this.style.display='none'">
+
+<div class="perhatian">
+perhatian, sebelum tf harap liat kembali harga produk, dan jangan lupa ss bukti pembayaran.<br>
+untuk via qris, scan saja qr diatas bre ‼️💳
+</div>
+
+<div class="dana">
+  <div class="row">
+    <div><b>dana</b><br>
+    no dana : <span id="dana-num">085293745574</span><br>
+    a/n : no nama</div>
+    <button class="btn-copy" onclick="copyText('dana-num')">salin</button>
+  </div>
+  <br>
+  <b>qris</b><br>
+  a/n : naeel<br>
+  all payment - scan qr di atas
+  <br><br>
+  jika terjadinya salah tf / atau kendala apapun, saya tidak bertanggung jawab ❗
+</div>
+
+</div>
+
+<script>
+function copyText(id){
+  let t = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(t);
+  alert('disalin: ' + t);
+}
+</script>
+
+</body>
+</html>
